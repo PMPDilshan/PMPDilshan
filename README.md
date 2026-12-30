@@ -11,6 +11,9 @@ I plan and optimize a live mobile network (GSM, UMTS, LTE, 5G) and build the dat
 
 **Skills:** RF/RAN optimization · LTE/5G · Python · SQL · Apache Airflow · Machine Learning · Deep Learning · Power BI · Looker Studio · AWS
 
+**Projects**
+- **[FaultDesk](https://github.com/PMPDilshan/faultdesk)**: AWS prototype that routes broadband tickets with a custom ML model and drafts guarded handover notes with Amazon Nova Lite. Includes a gated training pipeline, model approval, rollback and safe fallback. *SageMaker, Bedrock, Lambda, GitHub Actions*
+
 **Writing**
 - [Your Network Alarms Are Lying to You: static KPI thresholds and the concept-drift trap](https://pmpdilshan.github.io/kpi-anomaly-detection.html)
 - [Swapping 500+ Live Cell Sites Without Customers Noticing: Lessons from a Vendor Swap](https://pmpdilshan.github.io/vendor-swap-lessons.html)
